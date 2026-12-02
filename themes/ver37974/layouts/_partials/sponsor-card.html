@@ -1,0 +1,11 @@
+{{/* One sponsor on the Sponsors page: blurb on the left, logo on the right
+     (logo on top on small screens). Context: sponsor page. */}}
+<li class="sponsor">
+  {{ partial "sponsor-logo.html" . }}
+  <div class="sponsor__body">
+    <h3>{{ .Title }}</h3>
+    {{ with .Params.blurb }}<p class="sponsor__blurb">{{ . }}</p>{{ end }}
+    {{ with .Params.message }}<p class="sponsor__thanks">{{ . }}</p>{{ end }}
+    {{ with .Params.website }}<a class="sponsor__link" href="{{ . }}" rel="noopener sponsored">Visit their website</a>{{ end }}
+  </div>
+</li>

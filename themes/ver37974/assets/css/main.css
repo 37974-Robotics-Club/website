@@ -432,22 +432,38 @@ a.tag:hover { border-color: var(--wheat); color: var(--wheat); }
 .video-title { margin: 0.6rem 0 0; font-weight: 700; }
 
 /* ---------- Sponsors ---------- */
-.tier + .tier { margin-top: 3.5rem; }
-.tier h2 { font-size: var(--step-3); display: flex; align-items: baseline; gap: 1rem; }
-.tier h2 span { font-family: var(--font-body); font-weight: 400; font-size: var(--step--1); color: var(--muted); letter-spacing: 0; }
-.logo-wall { display: grid; gap: 1.25rem; list-style: none; padding: 0; margin: 0; }
-.logo-wall--1 { grid-template-columns: repeat(auto-fill, minmax(18rem, 1fr)); }
-.logo-wall--2 { grid-template-columns: repeat(auto-fill, minmax(14rem, 1fr)); }
-.logo-wall--3, .logo-wall--4 { grid-template-columns: repeat(auto-fill, minmax(10.5rem, 1fr)); }
-.sponsor { display: flex; flex-direction: column; height: 100%; }
+.past { margin-top: 3.5rem; }
+/* Logo tile: every logo sits on the same white card, same shape, same padding,
+   so dark, light and full-colour logos all read the same. */
 .sponsor__logo {
   background: var(--white); border-radius: var(--radius); display: grid; place-items: center;
-  aspect-ratio: 16 / 9; padding: 12%; text-decoration: none;
+  aspect-ratio: 16 / 9; padding: 12%; text-decoration: none; overflow: hidden;
 }
 .sponsor__logo img { max-height: 100%; width: auto; max-width: 100%; object-fit: contain; }
 .sponsor__logo span { font-family: var(--font-display); font-weight: 800; font-size: var(--step-2); color: var(--navy); text-align: center; line-height: 1; }
-.sponsor h3 { font-size: var(--step-1); margin: 0.75rem 0 0.2rem; }
-.sponsor p { color: var(--muted); font-size: var(--step--1); margin: 0; }
+/* For white or light logos: a dark tile instead of the white one (set "Logo colour" in the admin editor). */
+.sponsor__logo--on-dark { background: var(--navy-deep); box-shadow: 0 0 0 1px var(--navy-line) inset; }
+.sponsor__logo--on-dark span { color: var(--white); }
+
+/* Sponsors page: one card per sponsor. Logo on top on mobile, on the right on desktop. */
+.sponsor-list { display: grid; gap: 1.5rem; list-style: none; padding: 0; margin: 0; }
+.sponsor {
+  display: grid; gap: 1.5rem; align-items: center;
+  background: var(--navy-raised); border-top: 3px solid var(--gold); border-radius: var(--radius);
+  padding: clamp(1.25rem, 3vw, 2rem);
+}
+.sponsor .sponsor__logo { padding: 10%; }
+.sponsor .sponsor__logo:not(.sponsor__logo--on-dark) { box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.08) inset; }
+.sponsor__body { min-width: 0; }
+.sponsor h3 { font-size: var(--step-2); margin: 0 0 0.6rem; }
+.sponsor__blurb { font-size: var(--step-0); color: var(--text); max-width: var(--measure); margin: 0 0 0.75rem; }
+.sponsor__thanks { font-size: var(--step--1); color: var(--muted); font-style: italic; max-width: var(--measure); margin: 0 0 0.75rem; }
+.sponsor__link { font-size: var(--step--1); font-weight: 700; }
+@media (min-width: 48rem) {
+  .sponsor { grid-template-columns: 1fr minmax(16rem, 22rem); gap: 2.5rem; }
+  .sponsor .sponsor__logo { grid-column: 2; grid-row: 1; }
+  .sponsor__body { grid-column: 1; grid-row: 1; }
+}
 .logo-strip { display: flex; flex-wrap: wrap; gap: 1rem; align-items: stretch; list-style: none; padding: 0; margin: 0; }
 .logo-strip li { flex: 1 1 9rem; max-width: 13rem; }
 .logo-strip .sponsor__logo { padding: 10%; }
