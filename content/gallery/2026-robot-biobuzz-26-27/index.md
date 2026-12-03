@@ -33,5 +33,7 @@ photos:
     caption: Limelight POV (Point of View) vs Distance - graph during testing
   - image: limelight testing 120cm.jpg
     caption: Real life distance of Limelight POV testing
+  - image: comp1_robot_ready.jpg
+    caption: 'Competition #1, robot ready!'
 videos: []
 ---
