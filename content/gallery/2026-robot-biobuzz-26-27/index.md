@@ -7,14 +7,12 @@ cover: Screenshot 2026-10-30 18.45.21.png
 photos:
   - image: Screenshot 2026-10-30 18.46.21.png
     caption: CADed version of our first prototype
-  - image: https://cdn.discordapp.com/attachments/1550737349103845488/1572426347798732870/image.png?ex=6afe53a7&is=6afd0227&hm=badbf4c6f99b37265ffdd4dc4505962bf504563b30fd816f160d7366bcca1289
+  - image: early master CAD.png
     caption: Master Cad of our Robot
-  - image: https://cdn.discordapp.com/attachments/1550737349103845488/1572428326822477856/image.png?ex=6afe557f&is=6afd03ff&hm=5a29c71e327b367819720d57d695a159116d7029dee14b4d2016e7f1b8afdd50
+  - image: Intake Assembly Sketch.png
     caption: Intake assembly sketch
   - image: pasted-image-1794969752386.png
     caption: Intake Ramp Cad
-  - image: https://cdn.discordapp.com/attachments/1550737349103845488/1572427085941837864/image.png?ex=6afe5457&is=6afd02d7&hm=f8f70ad9c45ad97a7180445f8cddb18971ef3b874801e61e94e28238f462b89d
-    caption: Screenshot of the Master Cad from the top
   - image: image.png
     caption: experimental Robot Chassis
   - image: rn_image_picker_lib_temp_245dd88c-0cd8-40d8-873d-fdf2e9bc6a99.jpg
@@ -29,5 +27,11 @@ photos:
     caption: Structural Side Assembly
   - image: robot-build-closeup.png
     caption: Working on the robot frame and drivetrain during build
+  - image: Drive wheel and intake complexity.jpg
+    caption: Drive wheel and intake assembly gear complexity
+  - image: limelight point of view vs distance testing.png
+    caption: Limelight POV (Point of View) vs Distance - graph during testing
+  - image: limelight testing 120cm.jpg
+    caption: Real life distance of Limelight POV testing
 videos: []
 ---
