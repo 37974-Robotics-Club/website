@@ -6,7 +6,7 @@ subteams:
   - Programming
   - Build
 grade: 8
-joined: '2025'
+joined: ''
 bio: ''
 photo: ''
 photo_consent: false

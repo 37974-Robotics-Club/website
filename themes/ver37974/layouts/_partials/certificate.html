@@ -1,0 +1,16 @@
+{{/* Certificate of incorporation: a PDF or image uploaded in the site editor, or a placeholder.
+     Usage: {{ partial "certificate.html" (dict "page" . "src" "/images/uploads/x.pdf" "name" "Legal name") }} */}}
+{{- $file := "" -}}
+{{- with .src -}}
+  {{- with resources.Get (strings.TrimPrefix "/" .) -}}{{- $file = . -}}{{- else -}}{{- warnf "Certificate file not found: %s" . -}}{{- end -}}
+{{- end -}}
+{{- if $file -}}
+  {{- if eq $file.MediaType.MainType "image" -}}
+  <a class="certificate" href="{{ $file.RelPermalink }}">{{ partial "img.html" (dict "page" .page "src" .src "width" 800 "alt" (printf "Certificate of incorporation for %s" .name)) }}</a>
+  {{- else -}}
+  <p>Our certificate of incorporation, issued by Corporations Canada.</p>
+  <p><a class="btn btn--primary" href="{{ $file.RelPermalink }}">View certificate ({{ upper $file.MediaType.SubType }})</a></p>
+  {{- end -}}
+{{- else -}}
+  <p class="empty certificate-empty">Our certificate of incorporation will be posted here.</p>
+{{- end -}}

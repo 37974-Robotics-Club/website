@@ -40,10 +40,10 @@ summaryLength = 30
 [params]
   # Shown in the header, footer and page titles.
   teamNumber = "37974"
-  teamName = "37974 Robotics"
+  teamName = "37974 Robotics Club"
   legalName = "37974 Robotics Club"
   city = "Edmonton, Alberta"
-  description = "FIRST Tech Challenge team 37974: a student-run youth robotics club in Edmonton, Alberta."
+  description = "A not-for-profit youth robotics organization in Edmonton, Alberta, and home of FIRST Tech Challenge team 37974."
 
   # Contact. Leave a value empty ("") to hide it.
   email = "info@ftc37974.ca"
@@ -76,7 +76,7 @@ summaryLength = 30
 [menus]
   [[menus.main]]
     identifier = "team"
-    name = "Team"
+    name = "About"
     url = "/about/"
     weight = 10
   [[menus.main]]

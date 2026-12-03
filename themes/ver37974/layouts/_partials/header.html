@@ -19,7 +19,8 @@
                 <svg class="nav__caret" viewBox="0 0 10 6" aria-hidden="true"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>
               </button>
               <ul class="nav__sub" id="sub-{{ $i }}">
-                {{ range .Children }}
+                {{/* Outreach stays out of the menu until there is an outreach event to show. */}}
+                {{ range .Children }}{{ if and (eq .URL ("outreach/" | relURL)) (not (where site.RegularPages "Section" "outreach")) }}{{ continue }}{{ end }}
                   <li><a href="{{ .URL }}"{{ if eq .URL $current.RelPermalink }} aria-current="page"{{ end }}>{{ .Name }}</a></li>
                 {{ end }}
               </ul>

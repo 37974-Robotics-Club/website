@@ -6,7 +6,7 @@ subteams:
   - Outreach
   - CAD
 grade: 11
-joined: '2025'
+joined: ''
 bio: ''
 photo: ''
 photo_consent: false

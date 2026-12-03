@@ -1,12 +1,12 @@
 ---
 title: Home
-description: FIRST Tech Challenge team 37974 "Subject to Change", a community youth robotics club in Edmonton, Alberta.
+description: 37974 Robotics Club is a not-for-profit youth robotics organization in Edmonton, Alberta, and home of FIRST Tech Challenge team 37974.
 hero:
-  kicker: FIRST Tech Challenge Team 37974 Subject to Change, Edmonton
+  kicker: 37974 Robotics Club, Edmonton, Alberta
   title: Every robot is a new version.
-  text: We're a community youth robotics club participating in the FIRST Tech Challenge. Each season we design, build, code and drive a competition robot, striving for innovation and exploring opportunities to grow our skills.
+  text: We're a not-for-profit organization helping youth learn leadership, teamwork and technical skills through competitive robotics. Each season our FIRST Tech Challenge team, Subject to Change, designs, builds, codes and drives a new robot.
   buttons:
-    - label: Meet the team
+    - label: About the club
       url: /about/
     - label: Sponsor us
       url: /sponsor-us/
@@ -20,7 +20,7 @@ pillars:
     url: /portfolio/
     link_label: Read the journal
   - title: Share
-    text: Outreach events to come.
-    url: /outreach/
-    link_label: See our outreach
+    text: See our students at meets, build sessions and weekly meetings, and follow the season in photos.
+    url: /gallery/
+    link_label: See the gallery
 ---

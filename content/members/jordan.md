@@ -6,7 +6,7 @@ subteams:
   - Programming
   - CAD
 grade: 12
-joined: '2025'
+joined: ''
 bio: ''
 photo: ''
 photo_consent: false

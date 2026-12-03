@@ -6,7 +6,7 @@ subteams:
   - Build
   - Outreach
 grade: 12
-joined: '2023'
+joined: ''
 bio: ''
 photo: ''
 photo_consent: false

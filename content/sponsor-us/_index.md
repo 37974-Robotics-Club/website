@@ -11,4 +11,6 @@ reasons:
 contact_text: Tell us a little about your organization and we'll send our sponsorship package, or set up a visit to see the robot in person.
 ---
 
+37974 Robotics Club is the not-for-profit organization that runs *FIRST* Tech Challenge team 37974, "Subject to Change". Your sponsorship goes to the club, and the team and its students benefit.
+
 *FIRST* Tech Challenge teams build a new robot every season, and parts, field elements and fees add up. Students and families cover what they can through fees and fundraising. Sponsors make up the difference, so cost is never the reason a student can't join.

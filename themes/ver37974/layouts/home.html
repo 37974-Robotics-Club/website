@@ -5,7 +5,7 @@
   <div class="wrap hero__grid">
     <div>
       {{ with $h.kicker }}<p class="hero__kicker">{{ . }}</p>{{ end }}
-      <h1><a href="{{ "images/every-robot.png" | relURL }}" aria-label="Open the troll-face image">{{ substr $title 0 1 }}</a>{{ substr $title 1 }}</h1>
+      <h1>{{ $title }}</h1>
       {{ with $h.text }}<p class="lead">{{ . | markdownify }}</p>{{ end }}
       <div class="btn-row">
         {{ range $i, $b := $h.buttons }}
@@ -38,7 +38,8 @@
     </div>
     <div class="now__panel">
       <h2>Latest announcement</h2>
-      {{ with $latest }}
+      {{ with $latest }}{{ $a := . }}
+        {{ with .Params.cover }}<a class="now__img" href="{{ $a.RelPermalink }}" tabindex="-1" aria-hidden="true">{{ partial "img.html" (dict "page" $a "src" . "fill" "600x300" "alt" "") }}</a>{{ end }}
         <h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
         <p class="muted" style="margin:0">{{ partial "date.html" .Date }}</p>
       {{ else }}

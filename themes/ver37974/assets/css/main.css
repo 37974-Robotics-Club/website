@@ -132,6 +132,7 @@ hr { border: 0; border-top: 1px solid var(--navy-line); margin: 2.5rem 0; }
 .brand img { width: 2.75rem; height: 2.75rem; }
 .brand__name { font-family: var(--font-display); font-weight: 800; font-size: 1.6rem; line-height: 1; letter-spacing: 0.01em; }
 .brand__name small { display: block; font-family: var(--font-body); font-weight: 400; font-size: 0.78rem; color: var(--muted); letter-spacing: 0; margin-top: 0.2rem; }
+@media (max-width: 24rem) { .brand__name { font-size: 1.2rem; } }
 
 .nav-toggle {
   display: none; background: none; border: 2px solid var(--navy-line); color: var(--white);
@@ -271,6 +272,8 @@ hr { border: 0; border-top: 1px solid var(--navy-line); margin: 2.5rem 0; }
 .now__panel h3 { font-size: var(--step-2); margin-bottom: 0.35rem; }
 .now__panel h3 a { color: var(--white); text-decoration: none; }
 .now__panel h3 a:hover { color: var(--wheat); }
+.now__img { display: block; margin-bottom: 1rem; }
+.now__img img { width: 100%; aspect-ratio: 2 / 1; object-fit: cover; border-radius: var(--radius); }
 
 /* ---------- Post lists ---------- */
 .post-grid { display: grid; gap: 2.5rem 2rem; }
@@ -296,6 +299,9 @@ hr { border: 0; border-top: 1px solid var(--navy-line); margin: 2.5rem 0; }
 .row h3 a { color: var(--white); text-decoration: none; }
 .row h3 a:hover { color: var(--wheat); }
 .row p { margin: 0; color: var(--muted); }
+.row__thumb { margin-top: 0.6rem; }
+.row__thumb img { width: 100%; aspect-ratio: 3 / 2; object-fit: cover; border-radius: var(--radius); }
+@media (min-width: 44rem) { .row--thumb { grid-template-columns: 10rem 1fr 11rem; } .row__thumb { margin-top: 0; } }
 .pin { color: var(--navy); background: var(--wheat); font-weight: 700; font-size: 0.75rem; padding: 0.15rem 0.45rem; border-radius: var(--radius); margin-left: 0.5rem; vertical-align: middle; font-family: var(--font-body); }
 
 .tags { display: flex; flex-wrap: wrap; gap: 0.4rem; margin: 0.6rem 0 0; padding: 0; list-style: none; }
@@ -348,6 +354,11 @@ a.tag:hover { border-color: var(--wheat); color: var(--wheat); }
 @media (min-width: 44rem) { .roles li { grid-template-columns: 14rem 1fr; } }
 .roles strong { font-family: var(--font-display); font-size: var(--step-1); color: var(--white); line-height: 1.15; }
 .roles p { margin: 0; color: var(--muted); }
+
+.board__name { color: var(--white); font-weight: 700; }
+.certificate { display: block; background: var(--white); padding: 0.75rem; border-radius: var(--radius); }
+.certificate img { width: 100%; }
+.certificate-empty { display: grid; place-items: center; text-align: center; min-height: 14rem; margin: 0; }
 
 .contact-list { list-style: none; padding: 0; margin: 0; display: grid; gap: 0.9rem; }
 .contact-list li { display: grid; grid-template-columns: 1.5rem 1fr; gap: 0.75rem; align-items: start; }

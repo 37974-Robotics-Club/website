@@ -12,10 +12,40 @@
 
   {{ with .Params.values }}
   <section style="margin-bottom:var(--section)">
-    <div class="sec-head"><h2>What we value</h2></div>
+    <div class="sec-head"><h2>Mission and values</h2></div>
     <ul class="values">
       {{ range . }}<li><h3>{{ .title }}</h3><p>{{ .text }}</p></li>{{ end }}
     </ul>
+  </section>
+  {{ end }}
+
+  {{ with .Params.governance }}
+  <section id="organization" style="margin-bottom:var(--section)">
+    <div class="sec-head"><h2>{{ .title | default "Our organization" }}</h2></div>
+    <div class="split">
+      <div>
+        {{ with .text }}<div class="prose">{{ . | markdownify }}</div>{{ end }}
+        <dl class="specs" style="margin-top:1.5rem">
+          <dt>Legal name</dt><dd>{{ .legal_name | default site.Params.legalName }}</dd>
+          <dt>Corporation type</dt><dd>Federal not-for-profit corporation</dd>
+          <dt>Governing law</dt><dd>Canada Not-for-profit Corporations Act</dd>
+          {{ with .corporation_number }}<dt>Corporation number</dt><dd>{{ . }}</dd>{{ end }}
+          {{ with .incorporated }}<dt>Incorporated</dt><dd>{{ partial "date.html" (time.AsTime .) }}</dd>{{ end }}
+        </dl>
+        {{ with .registry_url }}<p style="margin-top:1rem"><a href="{{ . }}" rel="noopener">View our record with Corporations Canada</a></p>{{ end }}
+      </div>
+      <div>
+        <h3>Certificate of incorporation</h3>
+        {{ partial "certificate.html" (dict "page" $ "src" .certificate "name" (.legal_name | default site.Params.legalName)) }}
+      </div>
+    </div>
+    {{ with .board }}
+    <h3 style="margin-top:3rem">Board of directors</h3>
+    {{ with $.Params.governance.board_text }}<div class="prose" style="margin-bottom:1.5rem">{{ . | markdownify }}</div>{{ end }}
+    <ul class="roles">
+      {{ range . }}<li><strong>{{ .position }}</strong><p>{{ with .name }}<span class="board__name">{{ . }}</span>{{ else }}Name to be added{{ end }}{{ with .email }}<br><a href="mailto:{{ . }}">{{ . }}</a>{{ end }}</p></li>{{ end }}
+    </ul>
+    {{ end }}
   </section>
   {{ end }}
 

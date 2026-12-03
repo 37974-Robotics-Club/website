@@ -4,7 +4,7 @@
 
 cta:
   title: Help us build the 37974 Robotics Club!
-  text: Sponsors pay for parts, tools, field equipement, and fees that students can't cover on their own.
+  text: Sponsors pay for parts, tools, field equipment, and fees that students can't cover on their own.
 budget_intro: Our planned budget. In addition to club startup costs, each robot has a startup cost. The rest of the costs we need to cover are to keep each robot ready for the competition field.
 budget:
   - item: Tools, cutting and machining equipment

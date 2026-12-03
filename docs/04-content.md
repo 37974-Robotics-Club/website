@@ -307,7 +307,7 @@ Events move from "Coming up" to "Past events" by themselves, the day after they 
 | --- | --- |
 | `title`, `date`, `summary` | |
 | `author` (blog) | First name |
-| `cover`, `cover_alt` (blog) | Image and its description |
+| `cover`, `cover_alt` | Image and its description |
 | `tags` (blog, list) | Creates tag pages like `/tags/robot/` |
 | `pinned` (announcements) | `true` keeps it at the top, and on the home page |
 

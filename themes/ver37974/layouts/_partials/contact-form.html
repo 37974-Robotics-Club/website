@@ -25,9 +25,9 @@
   <div class="field"><label for="{{ $.kind }}-msg">Message</label><textarea id="{{ $.kind }}-msg" name="message" required></textarea></div>
   <p class="hp" aria-hidden="true"><label>Leave this empty <input name="_gotcha" tabindex="-1" autocomplete="off"></label></p>
   <div><button class="btn btn--primary" type="submit">{{ cond $sponsor "Send sponsorship enquiry" "Send message" }}</button></div>
-  <p class="small muted" style="margin:0">We reply within a few days. Messages go to the team's adult coaches and directors.</p>
+  <p class="small muted" style="margin:0">We reply within a few days. Messages go to the club's adult coaches and directors.</p>
 </form>
 {{ else }}
-<p>Email us at <a href="mailto:{{ $to }}{{ if $sponsor }}?subject=Sponsorship%20enquiry{{ end }}">{{ $to }}</a>. Messages go to the team's adult coaches and directors, and we reply within a few days.</p>
-<p><a class="btn btn--primary" href="mailto:{{ $to }}{{ if $sponsor }}?subject=Sponsorship%20enquiry{{ end }}">{{ cond $sponsor "Email us about sponsoring" "Email the team" }}</a></p>
+<p>Email us at <a href="mailto:{{ $to }}{{ if $sponsor }}?subject=Sponsorship%20enquiry{{ end }}">{{ $to }}</a>. Messages go to the club's adult coaches and directors, and we reply within a few days.</p>
+<p><a class="btn btn--primary" href="mailto:{{ $to }}{{ if $sponsor }}?subject=Sponsorship%20enquiry{{ end }}">{{ cond $sponsor "Email us about sponsoring" "Email the club" }}</a></p>
 {{ end }}

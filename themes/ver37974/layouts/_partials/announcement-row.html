@@ -1,9 +1,10 @@
 <li>
-  <div class="row">
+  <div class="row{{ if .Params.cover }} row--thumb{{ end }}">
     <div class="row__when"><time datetime="{{ .Date.Format "2006-01-02" }}">{{ partial "date.html" .Date }}</time></div>
     <div>
       <h3><a href="{{ .RelPermalink }}">{{ .Title }}</a>{{ if .Params.pinned }}<span class="pin">Pinned</span>{{ end }}</h3>
       <p>{{ .Params.summary | default .Summary | plainify | truncate 180 }}</p>
     </div>
+    {{ with .Params.cover }}<a class="row__thumb" href="{{ $.RelPermalink }}" tabindex="-1" aria-hidden="true">{{ partial "img.html" (dict "page" $ "src" . "fill" "360x240" "alt" "") }}</a>{{ end }}
   </div>
 </li>

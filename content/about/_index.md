@@ -1,11 +1,13 @@
 ---
 title: About Us
-lead: A student-run FIRST Tech Challenge team for ages 12 to 18, founded in Edmonton, Alberta in 2026.
+lead: A not-for-profit organization in Edmonton, Alberta, helping youth ages 12 to 18 learn leadership, teamwork and technical skills through competitive robotics.
 facts:
   - label: Founded
     value: '2026'
   - label: Program
     value: FIRST Tech Challenge
+  - label: Team
+    value: 37974, Subject to Change
   - label: Ages
     value: 12 to 18
   - label: Home
@@ -13,14 +15,14 @@ facts:
   - label: Organization
     value: Federal not-for-profit corporation
 values:
-  - title: Values
-    text: Growth and progress is the emphasis within our team, striving for discovery through experimentation. Mistakes and errors do not hinder the progress of the team; rather, they allow us to grow in ways we couldn’t have imagined, acquiring new perspectives and ideas regarding certain aspects. This allows for innovation in our future endeavours, and for students to develop their passion in a team that encourages curiosity, collaboration and creativity, among many others.
   - title: Our Mission
-    text: Our team aims to promote innovation and discovery within robotics, and beyond that, the STEM community. The goal is to empower students through meaningful STEM education that will guide them in future endeavours, while also encouraging others, in particular the youth community, to explore the possibilities of STEM.
+    text: As set out in our articles of incorporation, our mission is to advance education by providing youth with structured opportunities to learn leadership, teamwork, and technical skills through competitive robotics programs, specifically the FIRST Tech Challenge. Through hands-on STEM learning, we help students explore their interests and prepare for future endeavours, and we encourage other young people to explore the possibilities of STEM.
+  - title: Our Values
+    text: Our club puts growth and progress first, striving for discovery through experimentation. Mistakes do not hinder progress; they allow students to grow in ways they couldn’t have imagined and to see ideas from new perspectives. We want students to develop their passion in a place that encourages curiosity, collaboration and creativity.
 structure:
-  title: Structure and Roles
+  title: Our competitive team
   text: |-
-    Our team has a specific structure consisting of several roles: mechanical, CAD, programming, outreach and the drive team. Each student belongs to one primary team and one subteam, where they are given the chance to explore their interests through different opportunities. 
+    The club's team, Subject to Change, has several roles: mechanical, CAD, programming, outreach and the drive team. Each student belongs to one primary team and one subteam, where they are given the chance to explore their interests through different opportunities. 
 
     Adult coaches and mentors teach, supervise and keep everyone safe.
   roles:
@@ -34,9 +36,30 @@ structure:
       text: The outreach team focuses on recording the engineering process and progress of the robot through the engineering portfolio, as well as managing all socials. Communication with the community is a major part of this role, including the promotion of FIRST values and attitudes.
     - name: Drive team
       text: This consists of the drivers, human player and drive coach. Before competitions, they practice together to ensure a smooth run during the matches.
+governance:
+  title: Our organization
+  text: 37974 Robotics Club is a federal not-for-profit corporation under the Canada Not-for-profit Corporations Act, with its registered office in Alberta. If the club ever dissolves, its remaining assets, after debts are paid, will not go to its members or directors. They will go to recognized non-profit organizations or registered charities in Canada with similar educational and youth STEM objectives.
+  legal_name: 37974 Robotics Club
+  corporation_number: '1823851-1'
+  incorporated: '2026-09-13'
+  registry_url: ''
+  board_text: The club is governed by a board of directors made up of a President, a Secretary, a Treasurer and two directors at large.
+  board:
+    - position: President
+      name: Roddi Potter
+      email: president@ftc37974.ca
+    - position: Secretary
+      name: Andy Ellis
+      email: ''
+    - position: Treasurer
+      name: Tze-Huey Chong
+      email: ''
+  certificate: /images/uploads/certificate-of-incorporation.pdf
 location_note: We meet in volunteer host homes, so we don't publish an address. Registered families get the details.
 ---
 
-Founded in 2026, "Subject to Change" is a parent-led team consisting of students from Edmonton, Alberta who build, code and drive a robot for _FIRST_ Tech Challenge. Through our participation in the First Tech Challenge, we work towards inspiring youth to a future in STEM and providing a multitude of opportunities to explore their passions. Each of our members have a specified role given that suits their strengths and interests, with chances to learn and grow in other areas. 
+37974 Robotics Club is a parent-led not-for-profit organization founded in Edmonton, Alberta in 2026. We give youth structured opportunities to learn leadership, teamwork and technical skills through competitive robotics.
 
-FTC teams design, build and program a robot to play a new game each season, competing in alliances against other teams from all around. Judges also award teams for their engineering process, outreach and teamwork, so our outreach and community work is just as valued.
+The club runs _FIRST_ Tech Challenge (FTC) team 37974, "Subject to Change". Its students design, build and program a robot to play a new game each season, competing in alliances against other teams. Each student has a role that suits their strengths and interests, with chances to learn and grow in other areas. Judges also award teams for their engineering process, outreach and teamwork, so our outreach and community work is just as valued.
+
+Sponsorships, grants and donations are made to the club, which uses them to support the team and its students.
