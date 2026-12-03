@@ -9,5 +9,19 @@ photos:
     caption: ''
   - image: 20261121_141828.jpg
     caption: ''
+  - image: 20261121_103205.webp
+    caption: ''
+  - image: 20261121_120025 (2).jpg
+    caption: ''
+  - image: 20261121_133615 (1).jpg
+    caption: ''
+  - image: 20261121_101950.jpg
+    caption: ''
+  - image: 20261121_102023 (1).jpg
+    caption: ''
+  - image: 20261121_104116.jpg
+    caption: ''
+  - image: 20261121_141423.jpg
+    caption: ''
 videos: []
 ---
