@@ -23,5 +23,13 @@ photos:
     caption: The team cheering on other matches (and gathering intel)
   - image: 20261121_141423.jpg
     caption: High score at this competition, amazing!
+  - image: Meet1 1 - 00000001.jpg
+    caption: Robot Waiting in Queing
+  - image: Meet1 2 B&W - 00000001.jpg
+    caption: Drive Team
+  - image: Meet1 3 - 00000001.jpg
+    caption: Chaos in the Pits
+  - image: Meet1 5 - 00000001.jpg
+    caption: Side Shot in the Practice Field
 videos: []
 ---
