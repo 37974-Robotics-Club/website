@@ -12,10 +12,10 @@ photos:
   - image: Screenshot 2026-10-30 18.40.30.png
     caption: Cutting plywood for robot frame and structure
   - image: 20261101_121949.webp
-    caption: ''
+    caption: Assembly of the transfer gear system
   - image: 20261101_113844.webp
-    caption: ''
-  - image: https://cdn.discordapp.com/attachments/1550737349103845488/1571727819246145657/Robot_Spotlight_-_00000001.jpg?ex=6afc71d9&is=6afb2059&hm=8296b59e64a318d168b97d960985e439ebe59be2f882ade86690180afaa79ee5
-    caption: ''
+    caption: Learning how to do "heat set inserts" for screwing machine screws into 3D printed parts
+  - image: Frame coming together.jpg
+    caption: Frame starting to come together - it's starting to look sort of like a robot!
 videos: []
 ---

@@ -8,6 +8,13 @@
     {{- with .page -}}{{- with .Resources.GetMatch $src -}}{{- $r = . -}}{{- end -}}{{- end -}}
     {{- if not $r -}}{{- with resources.Get (strings.TrimPrefix "/" $src) -}}{{- $r = . -}}{{- end -}}{{- end -}}
     {{- if $r -}}{{- if not (in (slice "jpeg" "png" "webp" "gif" "tiff" "bmp") $r.MediaType.SubType) -}}{{- $r = "" -}}{{- end -}}{{- end -}}
+    {{- /* Phones often save a photo sideways plus an EXIF "rotate me" tag. Hugo drops that tag
+         when it resizes, so turn the pixels the right way up first. */ -}}
+    {{- if $r -}}{{- if in (slice "jpeg" "webp" "tiff") $r.MediaType.SubType -}}
+      {{- with $r.Exif -}}{{- $o := int (.Tags.Orientation | default 1) -}}
+        {{- if gt $o 1 -}}{{- $r = $r.Filter (slice images.AutoOrient (images.Process "q95")) -}}{{- end -}}
+      {{- end -}}
+    {{- end -}}{{- end -}}
   {{- end -}}
 {{- end -}}
 {{- return $r -}}

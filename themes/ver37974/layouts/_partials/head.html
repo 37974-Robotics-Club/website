@@ -15,7 +15,7 @@
 
 {{/* Social sharing preview */}}
 {{ $og := "images/og-default.png" | absURL }}
-{{ with .Params.cover }}{{ with $.Resources.GetMatch . }}{{ $og = (.Fill "1200x630 Center").Permalink }}{{ else }}{{ $og = . | absURL }}{{ end }}{{ end }}
+{{ with .Params.cover }}{{ with $.Resources.GetMatch . }}{{ $og = ((partial "image-resolve.html" (dict "page" $ "src" .Name)).Fill "1200x630 Center").Permalink }}{{ else }}{{ $og = . | absURL }}{{ end }}{{ end }}
 <meta property="og:type" content="{{ cond .IsPage "article" "website" }}">
 <meta property="og:site_name" content="{{ site.Params.teamName }}">
 <meta property="og:title" content="{{ cond .IsHome site.Params.teamName .Title }}">

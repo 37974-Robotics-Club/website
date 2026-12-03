@@ -17,9 +17,9 @@
     {{ range . }}
       {{ $r := partial "image-resolve.html" (dict "page" $ "src" .src) }}
       {{ $full := "" }}{{ with $r }}{{ $full = (.Fit "1800x1800 webp").RelPermalink }}{{ else }}{{ $full = partial "link.html" .src }}{{ end }}
-      <li><button type="button" data-full="{{ $full }}" data-caption="{{ .caption }}" aria-label="Open photo{{ with .caption }}: {{ . }}{{ end }}">
+      <li><figure><button type="button" data-full="{{ $full }}" data-caption="{{ .caption }}" aria-label="Open photo{{ with .caption }}: {{ . }}{{ end }}">
         {{ partial "img.html" (dict "page" $ "src" .src "fill" "400x400" "alt" .caption) }}
-      </button></li>
+      </button>{{ with .caption }}<figcaption>{{ . }}</figcaption>{{ end }}</figure></li>
     {{ end }}
   </ul>
   <dialog class="lightbox" aria-label="Photo viewer">
