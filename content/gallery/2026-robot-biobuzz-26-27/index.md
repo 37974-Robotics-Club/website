@@ -35,5 +35,7 @@ photos:
     caption: Real life distance of Limelight POV testing
   - image: comp1_robot_ready.jpg
     caption: 'Competition #1, robot ready!'
+  - image: DSC08533.webp
+    caption: Robot upgraded with aluminum sides and flower intake
 videos: []
 ---
