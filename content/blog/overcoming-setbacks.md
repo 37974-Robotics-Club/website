@@ -3,7 +3,7 @@ title: Overcoming Setbacks
 date: 2026-11-18
 author: Mikko
 summary: ''
-cover: https://cdn.discordapp.com/attachments/1550737349103845488/1571727819246145657/Robot_Spotlight_-_00000001.jpg?ex=6aff14d9&is=6afdc359&hm=60189c57c6fa3665cbc9e3dc1d420a307da1df5c84a861ebfbfde0b1d6178127
+cover: /images/uploads/Robot_Spotlight.jpg
 cover_alt: Robot
 tags: []
 ---
