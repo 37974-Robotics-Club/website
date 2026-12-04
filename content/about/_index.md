@@ -16,7 +16,7 @@ facts:
     value: Federal not-for-profit corporation
 values:
   - title: Our Mission
-    text: As set out in our articles of incorporation, our mission is to advance education by providing youth with structured opportunities to learn leadership, teamwork, and technical skills through competitive robotics programs, specifically the FIRST Tech Challenge. Through hands-on STEM learning, we help students explore their interests and prepare for future endeavours, and we encourage other young people to explore the possibilities of STEM.
+    text: We are a community not-for-profit robotics club providing structured opportunities for youth to learn leadership, teamwork, and technical skills through competitive robotics programs, specifically the FIRST Tech Challenge. Through hands-on STEM learning, we help youth explore their interests and prepare for future endeavours, and we encourage other young people to explore the possibilities of STEM.
   - title: Our Values
     text: Our club puts growth and progress first, striving for discovery through experimentation. Mistakes do not hinder progress; they allow students to grow in ways they couldn’t have imagined and to see ideas from new perspectives. We want students to develop their passion in a place that encourages curiosity, collaboration and creativity.
 structure:
