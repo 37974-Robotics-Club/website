@@ -6,7 +6,7 @@ summary: A bunch of videos and photos from our first meet of the season!
 cover: 20261121_103205.webp
 photos:
   - image: 20261121_103205.webp
-    caption: Full team with the robot!  Even a hand made banner - awesome!
+    caption: Full team with the robot!  Even a handmade banner - awesome!
   - image: 20261121_141828.jpg
     caption: Lining up to test the autonomous program
   - image: 20261121_142518.jpg
@@ -24,7 +24,7 @@ photos:
   - image: 20261121_141423.jpg
     caption: High score at this competition, amazing!
   - image: Meet1 1 - 00000001.jpg
-    caption: Robot Waiting in Queing
+    caption: Robot waiting in queue
   - image: Meet1 2 B&W - 00000001.jpg
     caption: Drive Team
   - image: Meet1 3 - 00000001.jpg
